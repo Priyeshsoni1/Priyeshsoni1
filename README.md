@@ -2,7 +2,7 @@
 
 **AI / LLM Engineer** building RAG systems, tool-calling agents and the backend services behind them.
 
-I work at TurnKey Solutions on AI for test automation. Before that, I built logistics and healthcare products at Emeis Technologies. Based in Noida, India. Open to remote roles and to relocating.
+I work at TurnKey Solutions on AI for test automation. Before that, I built logistics and healthcare products at Emeis Technologies. Based in Noida, India.
 
 [LinkedIn](https://www.linkedin.com/in/priyesh-soni-6079881a7/) · [Email](mailto:priyesh9792@gmail.com) · [Hugging Face](https://huggingface.co/priyeshsoni)
 
